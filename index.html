@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="QuestFiles is a file manager for Meta Quest headsets — browse, copy, move, rename and delete files on your own device, from inside VR. No accounts, no ads, no data collection." />
+<title>QuestFiles — File Manager for Meta Quest | CamTech Labs</title>
+<style>
+  :root{
+    --bg0:#060b1a; --bg1:#0a1430; --card:rgba(255,255,255,.06);
+    --line:rgba(125,211,252,.35); --accent:#38bdf8; --accent2:#2dd4bf;
+    --text:#e8eefc; --muted:#9fb0d0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--text);background:linear-gradient(160deg,var(--bg0),var(--bg1) 55%,#081226);
+    min-height:100vh}
+  main{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+  .badge{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:999px;
+    color:var(--accent);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+  h1{font-size:52px;margin:18px 0 6px;line-height:1.05}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .tag{font-size:20px;color:var(--muted);margin:0 0 28px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 24px;margin:16px 0;backdrop-filter:blur(8px)}
+  .card h2{margin:0 0 10px;font-size:20px;color:var(--accent)}
+  .card p,.card li{color:var(--text);line-height:1.55}
+  ul{margin:8px 0;padding-left:20px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted)}
+  .chip b{color:var(--text)}
+  a{color:var(--accent)}
+  .cta{display:inline-block;margin-top:8px;padding:10px 20px;border-radius:10px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04101f;
+    font-weight:600;text-decoration:none}
+  footer{margin-top:40px;color:var(--muted);font-size:14px;line-height:1.6}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">CamTech Labs</span>
+  <h1>Quest<span class="grad">Files</span></h1>
+  <p class="tag">Your Quest&rsquo;s files, finally manageable — from inside the headset.</p>
+
+  <div class="card">
+    <h2>What it does</h2>
+    <p>QuestFiles is a file manager built for Meta Quest. Open it inside the headset and
+    your storage is simply there: big, readable folders you can actually tap with a controller.</p>
+    <ul>
+      <li>Browse your Quest&rsquo;s internal storage in a clean glass interface designed for VR.</li>
+      <li>Copy and move files between folders — QuestFiles never overwrites; name clashes are renamed safely instead.</li>
+      <li>Rename and delete files without reaching for a phone or a PC.</li>
+      <li>Made for the files VR actually fills your headset with: recordings, screenshots, downloads and app data.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Private by design</h2>
+    <p>Every file operation happens locally on your headset, on files you choose. QuestFiles
+    collects no data at all — no accounts, no analytics, no advertising, no third-party trackers —
+    and the contents of your files are never sent to CamTech Labs or to any other server.</p>
+    <a class="cta" href="privacy-policy.html">Read the privacy policy</a>
+  </div>
+
+  <div class="facts">
+    <span class="chip">Status <b>Submission in preparation — Meta Horizon Store (Nov 30, 2026)</b></span>
+    <span class="chip">Platforms <b>Meta Quest 2 · Quest Pro · Quest 3</b></span>
+    <span class="chip">Price <b>CA$6.99 / US$4.99</b></span>
+    <span class="chip">Data collected <b>None</b></span>
+  </div>
+
+  <footer>
+    QuestFiles is developed by Cameron Barry (CamTech Labs), an independent developer in Canada.<br />
+    Questions: <a href="mailto:twicethecam@gmail.com?subject=QuestFiles%20question">twicethecam@gmail.com</a><br />
+    &copy; 2026 Cameron Barry. QuestFiles.
+  </footer>
+</main>
+</body>
+</html>
